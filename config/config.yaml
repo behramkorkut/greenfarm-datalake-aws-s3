@@ -1,0 +1,16 @@
+aws:
+  region: eu-west-3
+  bucket_name: greenfarm-datalake-demo-berham2026  # Change avec tes initiales + année
+
+s3_structure:
+  raw_current: raw/current/
+  raw_archived: raw/archived/
+  processed: processed/
+
+data:
+  input_file: iot.json
+  output_file: capteurs_iot.parquet
+
+logging:
+  level: INFO
+  format: '%(asctime)s - %(name)s - %(levelname)s - %(message)s'
